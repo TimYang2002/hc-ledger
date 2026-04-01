@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m"feat: HC 記帳系統 v1 (multi-user + admin)"
+git branch -M main
+git remote add origin https://github.com/TimYang2002/hc-ledger.git
+git push -u origin main
